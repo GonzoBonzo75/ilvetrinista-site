@@ -117,26 +117,33 @@
 <article style="display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center; margin-bottom: 88px">
 <div style="flex: 1 1 620px; min-width: 0; position: relative">
 <div style="border: 12px solid #1D1B18; border-bottom-width: 18px; border-radius: 6px; background: #1D1B18">
-<!-- SKYDOG-SHOT: segnaposto, da sostituire con lo screenshot del prototipo -->
-<div style="aspect-ratio: 16 / 10; background: #2A2723; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 24px">
-<span style="font-weight: 800; font-size: 40px; letter-spacing: -.03em; color: #F07A6C">in allestimento…</span>
-<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #BDB5A8">Sky Dog — prototipo della home</span>
+<!-- SKYDOG-SHOT: prima e dopo, con la maniglia da trascinare -->
+<div class="pd">
+<img loading="lazy" src="img/skydog-dopo.jpg" alt="Dopo: la nostra proposta per la home di Sky Dog, con il cane con gli occhiali davanti al titolo Insieme, oltre ogni limite" width="1440" height="900">
+<img loading="lazy" class="pd-prima" src="img/skydog-prima.jpg" alt="Prima: la home attuale di Sky Dog, un'unica immagine con logo e slogan stampati sopra" width="1440" height="900">
+<input type="range" min="0" max="100" value="50" step="1" aria-label="Confronta la home di oggi con la nostra proposta">
+<span class="pd-linea" aria-hidden="true"><span class="pd-maniglia"><span>‹</span><span>›</span></span></span>
+<span class="pd-tag" style="left: 14px" aria-hidden="true">Prima</span>
+<span class="pd-tag" style="right: 14px; background: #B8322A" aria-hidden="true">Dopo</span>
 </div>
 <!-- /SKYDOG-SHOT -->
 </div>
-<span style="position: absolute; top: 24px; left: 24px; background: #FBF7EF; color: #1D1B18; border: 1.5px solid #1D1B18; border-radius: 4px; padding: 5px 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase">Proposta</span>
+<span style="position: absolute; top: 24px; left: 24px; z-index: 4; background: #FBF7EF; color: #1D1B18; border: 1.5px solid #1D1B18; border-radius: 4px; padding: 5px 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase">Proposta</span>
 </div>
 <div style="flex: 1 1 340px; min-width: 0">
-<p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #5E5850">Centro cinofilo · proposta 2026</p>
+<p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #5E5850">Restyling · centro cinofilo · proposta 2026</p>
 <h3 style="margin: 0; font-weight: 800; font-size: 40px; line-height: 1.05; letter-spacing: -.03em">Sky Dog</h3>
-<p style="margin: 18px 0 0; font-size: 17px; line-height: 1.6; color: #3E3A34">La proposta per il nuovo sito di un centro cinofilo di Collegno. I quattro colori del logo diventano quattro famiglie di attività, “Da dove comincio?” accompagna chi arriva con un cucciolo o un cane pieno di energia, gli appuntamenti si aggiornano da soli e il modulo di contatto si compila in base a cosa hai scelto.</p>
-<ul style="display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 24px 0 0; padding: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .04em; color: #3E3A34">
-<li style="border: 1px solid #CFC4AE; border-radius: 999px; padding: 6px 12px">Prototipo della home</li>
-<li style="border: 1px solid #CFC4AE; border-radius: 999px; padding: 6px 12px">Desktop e telefono</li>
-<li style="border: 1px solid #CFC4AE; border-radius: 999px; padding: 6px 12px">Appuntamenti automatici</li>
-<li style="border: 1px solid #CFC4AE; border-radius: 999px; padding: 6px 12px">Modulo precompilato</li>
+<p style="margin: 18px 0 0; font-size: 17px; line-height: 1.6; color: #3E3A34">Così lavoriamo quando un sito c'è già. Trascina la maniglia sulla foto: a sinistra la home di oggi, a destra la nostra proposta per questo centro cinofilo di Collegno.</p>
+<p style="margin: 22px 0 6px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #8E2A22">Abbiamo tenuto</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3E3A34">Il cane con gli occhiali, lo slogan, i quattro colori del logo e il tono ironico con cui raccontano le loro attività.</p>
+<p style="margin: 20px 0 6px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #8E2A22">Abbiamo cambiato</p>
+<ul style="margin: 0; padding: 0 0 0 1.1em; font-size: 16px; line-height: 1.6; color: #3E3A34">
+<li>Lo slogan non è più stampato nella foto: è testo vero, che Google legge.</li>
+<li>Il cane esce dall'immagine e diventa il protagonista, davanti al titolo.</li>
+<li>Il menu passa da nove voci a cinque, e i colori del logo diventano quattro famiglie di attività.</li>
+<li>Chi arriva la prima volta trova “Da dove comincio?”, e gli appuntamenti si aggiornano da soli.</li>
 </ul>
-<p style="margin: 28px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5850">Prototipo privato, visibile su richiesta.</p>
+<p style="margin: 24px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5850">Prototipo privato, visibile su richiesta.</p>
 </div>
 </article>
 
@@ -446,5 +453,6 @@
 
 </div>
 <script src="js/contatti.js" defer></script>
+<script src="js/prima-dopo.js" defer></script>
 </body>
 </html>
