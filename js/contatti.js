@@ -2,7 +2,7 @@
    Per attivarlo: richiedere la chiave su https://web3forms.com con l'email che deve
    ricevere le richieste e incollarla qui sotto (la chiave è pubblica per natura). */
 (function () {
-  var ACCESS_KEY = "INSERISCI-QUI-LA-CHIAVE-WEB3FORMS";
+  var ACCESS_KEY = "01019566-48fe-4a1d-8bef-20c5ff774890";
   var ENDPOINT = "https://api.web3forms.com/submit";
 
   var form = document.getElementById("modulo");
